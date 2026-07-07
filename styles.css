@@ -1,0 +1,111 @@
+@font-face {
+    font-family: "Inter";
+    src: url("assets\fonts\static\Inter-Bold.ttf");
+    font-weight: 700;
+    font-style: bold;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("assets\fonts\static\Inter-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("assets\fonts\static\Inter-SemiBold.ttf");
+    font-weight: 700;
+    font-style:bold;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("assets\fonts\Inter-VariableFont_slnt,wght.ttf");
+    font-weight: 500;
+    font-style: normal;
+}
+
+body{
+    background-color:hsl(0, 0%, 8%);
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height:100vh;
+    margin:0;
+}
+
+.socials{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color:hsl(0, 0%, 12%);
+    width:300px;
+    height:500px;
+    border-radius: 10px;
+}
+
+.socials img{
+    width:20%;
+    border-radius: 50%;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+.socials h2{
+    color:hsl(0, 0%, 100%);
+    margin-top:0px;
+    margin-bottom: 0px;
+    font-family: "Inter" , sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.socials h4{
+    color:hsl(75, 94%, 57%);
+    margin-top:8px;
+    margin-bottom: 0px;
+    font-family: "Inter" , sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.socials p{
+    color:hsl(0, 0%, 100%);
+    margin-top:0px;
+    margin-bottom: 1px;
+    font-family: "Inter" , sans-serif;
+    font-weight: 400;
+    font-size: 11px;
+}
+
+.links{
+list-style: none;
+margin:0px;
+padding:0px;
+}
+
+.links li{
+    margin-bottom:13px;
+    font-family: "Inter" , sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width:250px;
+    height:42px;
+    background-color:hsl(0, 0%, 20%);
+    border-radius: 5px;
+}
+
+.links a {
+    text-decoration: none;
+    color:hsl(0, 0%, 100%);
+}
+
+.links li:hover{
+    background-color:hsl(75, 94%, 57%);
+    cursor:pointer;
+}
+.links li:hover a{
+    color:hsl(0, 0%, 8%);
+}

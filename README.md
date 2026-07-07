@@ -19,7 +19,7 @@ Users should be able to:
 ### Links
 
 - **Solution URL:** https://www.frontendmentor.io/solutions/your-solution-link
-- **Live Site:** https://your-live-site-url.com
+- **Live Site:** https://social-links-profile-one-orcin.vercel.app/
 
 ---
 
